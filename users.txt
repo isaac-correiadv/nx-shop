@@ -1,0 +1,2 @@
+admin; admin
+cashier1; cashier
