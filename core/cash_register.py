@@ -34,6 +34,7 @@ def cash_register(list, user):
             sleep(2)
 
     while True:
+        print('[Y] Payment | [C] Close | [W] Withdrawls')
         product = input('Product: ').capitalize().strip()
         for datas in list:
             if datas['product'] == product:
