@@ -15,3 +15,19 @@ def counted_cash(cash):
 def calculate_cash_discrepacy(counted_cash, expected_balance):
     return counted_cash - expected_balance
 
+def best_seller():
+    with open('best_seller.txt', 'r', encoding='utf-8') as arquivo:
+        products = arquivo.readlines()
+
+        count_product = {}
+
+        for product in products:
+            product = product.strip()
+
+            if product in count_product:
+                count_product[product] += 1
+            else:
+                count_product[product] = 1
+        for item, quantity in count_product.items():
+            print(f'{item} - {quantity}x')
+        print('-' * 15)

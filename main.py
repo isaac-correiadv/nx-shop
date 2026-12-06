@@ -11,6 +11,7 @@ from core.search_product import search_products
 from core.cash_register import cash_register
 from core.check_products import check_products
 from login import load_users, login
+from core._register import best_seller
 os.system('clear')
 
 title = 'NX\'S SHOP'
@@ -72,6 +73,10 @@ while True:
             sleep(3)
             clear()
             break 
+        elif opt == 9:
+            best_seller()
+
+            
     elif user == 'cashier1':
         cash_register(products, user)
         break
